@@ -19,3 +19,5 @@ Launch lugs attached, ready to paint
 ![1725D4B8-C75F-434C-AAEC-37CAADE3320E_1_105_c](https://github.com/igeekinc/hobgoblin-rkt/assets/1008014/816a0583-e2ee-436f-85c6-e42468b10732)
 
 Ready to fly!
+
+![IMG_2746](https://github.com/igeekinc/hobgoblin-rkt/assets/1008014/3dfaf0d5-1120-4484-a145-73e542b526a9)
